@@ -32,6 +32,7 @@ export default {
     const simnet = await initSimnet(manifestPath, false, {
       trackCosts: costs,
       trackCoverage: coverage,
+      useOnDiskDeploymentPlan: options.clarinet.useOnDiskDeploymentPlan,
     });
 
     global.testEnvironment = "clarinet";
